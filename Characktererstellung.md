@@ -18,5 +18,5 @@ Jeder Spieler Startet mit 100 Punkten. So können auch kleinere vergehen mit ein
 **Spezialpunkte**:  
 Können abhängig von der Story/Spielewelt eingesetzt werden um z.B. Stabilität in einem Horro Szenario abzubilden.
 
-**Notizen**
+**Notizen**:  
 Hier kann jeder Spieler sich Notizen machen :) logisch.
